@@ -4,7 +4,7 @@
 
 # 📁 File System Snapshot Difference
 
-A **Python-based developer tool** that captures snapshots of a folder and compares them to detect **added, modified, and removed files**. The project includes a **Streamlit web UI** for easy interaction and a **Folder Statistics** feature that instantly previews folder details before creating snapshots.
+A **Python based developer tool** that captures snapshots of a folder and compares them to detect **added, modified, and removed files**. The project includes a **Streamlit web UI** for easy interaction and a **Folder Statistics** feature that instantly previews folder details before creating snapshots.
 This project was developed as part of an On Job Training (OJT) program to understand file system behavior, hashing, and UI integration using Streamlit.
 
 ---
@@ -37,7 +37,7 @@ This instant preview helps users understand the folder structure **before taking
 
 ### 4. Streamlit Web UI
 
-A clean and simple browser-based interface that allows users to:
+A clean and simple browser based interface that allows users to:
 
 - Enter a folder name → Automatically view folder statistics
 - Enter a snapshot name → Generate a snapshot
@@ -180,7 +180,7 @@ This OJT project is designed to help learners understand:
 
 - How file systems store and update data
 - How hashing helps detect content changes
-- How to build real-world developer tools
+- How to build real world developer tools
 - How to integrate backend logic with a Streamlit web UI
 - How to compute folder statistics and metadata
 - How to design clean, professional, and scalable project architecture
